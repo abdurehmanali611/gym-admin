@@ -581,7 +581,7 @@ export default function TenantDetailPage() {
                   <p className="text-[10px] font-medium uppercase tracking-[0.12em] text-muted-foreground">Current state</p>
                   <p className="mt-2 text-sm font-semibold capitalize text-foreground">{tenant.status}</p>
                   <p className="mt-1 text-xs text-muted-foreground">
-                    {isActive ? "Gym can sign in normally." : isLocked ? "Locked until its yearly fee is paid." : isSuspended ? "Suspended — activate to restore." : "Waiting for setup approval."}
+                    {isActive ? "Gym can sign in normally." : isLocked ? "Locked: staff cannot sign in until it is unlocked or the fee is paid." : isSuspended ? "Suspended — activate to restore." : "Waiting for setup approval."}
                   </p>
                 </div>
                 <div className="space-y-2 rounded-xl border border-white/8 bg-white/3 p-4">
